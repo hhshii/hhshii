@@ -1,0 +1,122 @@
+{
+  "profile": {
+    "username": "hhshii",
+    "name": "Fawen",
+    "handle": "@hhshii",
+    "bio": "Just a curious person.",
+    "status": "BUILDING",
+    "focusSummary": "AI · WEB · NATIVE",
+    "focus": [
+      "AI",
+      "TypeScript",
+      "SwiftUI",
+      "Cross-Platform",
+      "Local-First",
+      "Design Engineering"
+    ],
+    "website": ""
+  },
+  "projects": [
+    {
+      "id": "clipnest",
+      "repo": "hhshii/ClipNest",
+      "name": "ClipNest",
+      "kind": "Flagship Utility",
+      "layout": "full",
+      "description": "Fast, end-to-end encrypted clipboard sync across macOS, iOS, Windows, Android, and HarmonyOS.",
+      "tags": ["Swift", "Go", "Kotlin", "ArkTS", "E2EE"],
+      "homepage": "https://clipnest-app.pages.dev",
+      "badge": "LIVE"
+    },
+    {
+      "id": "codedrop",
+      "repo": "hhshii/CodeDrop",
+      "name": "CodeDrop",
+      "kind": "iOS / iPadOS App",
+      "layout": "half",
+      "description": "On-device verification code catcher with Dynamic Island one-tap copy for iPhone and iPad.",
+      "tags": ["Swift", "SwiftUI", "Dynamic Island"],
+      "homepage": "https://codedrop-app.pages.dev",
+      "badge": "LIVE"
+    },
+    {
+      "id": "resonance",
+      "repo": "hhshii/Resonance",
+      "name": "Resonance",
+      "kind": "Apple Health Insights",
+      "layout": "half",
+      "description": "Headphone listening statistics and audio exposure insights from Apple Health for iOS 18+ and iPadOS 18+.",
+      "tags": ["Swift", "SwiftUI", "HealthKit"],
+      "homepage": "https://resonance-app-wine.vercel.app",
+      "badge": "LIVE"
+    },
+    {
+      "id": "t3hud",
+      "repo": "hhshii/T3HUD",
+      "name": "T3HUD",
+      "kind": "Developer Tooling",
+      "layout": "full",
+      "description": "Minimalist HUD & plugin kit for T3 Code Desktop — starting with real-time Decode TPS monitoring.",
+      "tags": ["TypeScript", "Desktop HUD", "AI DevTools"],
+      "badge": "OPEN SOURCE"
+    }
+  ],
+  "skills": [
+    {
+      "category": "APPLE & NATIVE",
+      "items": ["Swift", "SwiftUI", "UIKit", "HealthKit", "ActivityKit", "macOS / iOS"]
+    },
+    {
+      "category": "SYSTEMS & MULTI-OS",
+      "items": ["Go", "Kotlin", "ArkTS", "Rust", "E2E Encryption", "Local-First Sync"]
+    },
+    {
+      "category": "WEB & INTERFACE",
+      "items": ["TypeScript", "React", "Svelte", "HTML / CSS", "Cloudflare Pages", "Vercel"]
+    },
+    {
+      "category": "AI & TOOLING",
+      "items": ["Agent Workflows", "MCP", "Desktop Plugins", "GitHub Actions", "CLI Automation"]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026.12",
+      "title": "T3HUD",
+      "detail": "Minimalist HUD & plugin kit for T3 Code Desktop with live Decode TPS."
+    },
+    {
+      "date": "2026.12",
+      "title": "ClipNest",
+      "detail": "Fast, E2E-encrypted clipboard sync across 5 desktop & mobile platforms."
+    },
+    {
+      "date": "2026.12",
+      "title": "CodeDrop",
+      "detail": "On-device verification code catcher with Dynamic Island one-tap copy."
+    },
+    {
+      "date": "2026.11",
+      "title": "Resonance",
+      "detail": "Apple Health headphone listening stats and audio exposure insights."
+    },
+    {
+      "date": "2026.07",
+      "title": "m-header",
+      "detail": "Published TypeScript tooling package and iterated through v0.5.4."
+    },
+    {
+      "date": "2019.04",
+      "title": "Apple Watch Awards",
+      "detail": "Created an interactive gallery archive of Apple Watch Activity Awards."
+    },
+    {
+      "date": "2015.09",
+      "title": "Joined GitHub",
+      "detail": "Started crafting open-source experiments and utilities as @hhshii."
+    }
+  ],
+  "footer": {
+    "note": "STATIC SVG PIPELINE · TYPESCRIPT + SATORI · UPDATED DAILY VIA GITHUB ACTIONS"
+  }
+}

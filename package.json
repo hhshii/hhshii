@@ -1,0 +1,25 @@
+{
+  "name": "hhshii-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsx src/build.ts",
+    "build:offline": "OFFLINE=1 tsx src/build.ts",
+    "preview": "tsx src/preview.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/geist-mono": "^5.2.5",
+    "@fontsource/geist-sans": "^5.2.5",
+    "react": "^19.0.0",
+    "satori": "^0.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
