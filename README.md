@@ -3,7 +3,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Fawen (@hhshii) — Just a curious person."></picture>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub Activity — 282 contributions in the last year; Top public languages: Swift 60.8%, TypeScript 18.7%, Go 5.5%, Kotlin 4.7%, Python 3.2%, Other 7.1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub Activity — 284 contributions in the last year; Top public languages: Swift 60.8%, TypeScript 18.7%, Go 5.5%, Kotlin 4.7%, Python 3.2%, Other 7.1%"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
